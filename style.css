@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Glass Card */
+.container {
+    width: 100%;
+    max-width: 750px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    padding: 25px;
+    color: #ffffff;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+input[type="file"] {
+    margin-bottom: 15px;
+    color: white;
+}
+
+/* Canvas */
+canvas {
+    width: 100%;
+    max-height: 400px;
+    border-radius: 15px;
+    margin: 20px 0;
+    transition: 0.3s ease;
+}
+
+canvas:hover {
+    transform: scale(1.02);
+}
+
+/* Controls */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 500;
+    text-align: left;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.btn-group {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Buttons */
+button {
+    padding: 10px 18px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    background: linear-gradient(45deg, #00c9ff, #92fe9d);
+    color: #111;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Text Section */
+.text-section {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.text-section input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 60%;
+    min-width: 180px;
+    margin: 5px;
+}
+
+.download {
+    background: linear-gradient(45deg, #f7971e, #ffd200);
+}
+
+.reset {
+    background: linear-gradient(45deg, #ff512f, #dd2476);
+    color: white;
+}
+
+.bottom-btns {
+    margin-top: 20px;
+}
+
+/* 📱 Responsive Design */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    canvas {
+        max-height: 300px;
+    }
+
+    .text-section input {
+        width: 100%;
+    }
+
+    button {
+        padding: 8px 14px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 20px;
+    }
+
+    canvas {
+        max-height: 250px;
+    }
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
